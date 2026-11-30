@@ -5,7 +5,7 @@ author: Just Sustainability Design Lab
 last_modified_at: ""
 tags:
   - milestone
-excerpt: ""
+excerpt: "In this issue of the JSD Lab Fall newsletter, we remember Curtis McCord, announce our third JSD Open Lab, welcome new members, and share research on data visceralization, the environmental costs of surveillance capitalism, permacomputing, and sustainability education, alongside updates on international collaborations, awards, and recent publications."
 ---
 
 {%
