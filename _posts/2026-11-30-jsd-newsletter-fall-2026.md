@@ -10,11 +10,6 @@ excerpt: ""
 
 {%
   include figure.html
-  image="/images/Just_Sustainability_Design_Lab.png"
-%}
-
-{%
-  include figure.html
   image="/images/JSD_lab_Newsletter_3_1.png"
 %}
 
@@ -227,23 +222,35 @@ Victoria is a PhD candidate at the University of Basel's Digital Humanities Lab 
 
 # Recent Publications
 
-Nils Bonfils and Christoph Becker. 2026. The Environmental Costs of Surveillance Capitalism: A Case Study of Social Media Platforms. In the 12th International Conference on ICT for Sustainability (ICT4S), Bern, Switzerland. May 2026.
+**Nils Bonfils** and **Christoph Becker**. 2026. The Environmental Costs of Surveillance Capitalism: A Case Study of Social Media Platforms. In the 12th International Conference on ICT for Sustainability (ICT4S), Bern, Switzerland. May 2026.
 
 [https://doi.org/10.48550/arXiv.2605.26314](https://doi.org/10.48550/arXiv.2605.26314)
 
-Han Qiao, Rowan O.A. Munson, Nadia Mariyan Smith, Eshta Bhardwaj, and Christoph Becker. 2026. Humour as Resistance: Visceralizing the Environmental and Social Impact of AI through Humour-based Creative Practices. In Proceedings of the 2026 Conference on Creativity and Cognition (C&C '26). Association for Computing Machinery, New York, NY, USA, July 2026. [https://doi.org/10.1145/3803784.3807546](https://doi.org/10.1145/3803784.3807546)
+**Han Qiao**, **Rowan O.A. Munson**, **Nadia Mariyan Smith**, **Eshta Bhardwaj**, and **Christoph Becker**. 2026. Humour as Resistance: Visceralizing the Environmental and Social Impact of AI through Humour-based Creative Practices. In Proceedings of the 2026 Conference on Creativity and Cognition (C&C '26). Association for Computing Machinery, New York, NY, USA, July 2026. [https://doi.org/10.1145/3803784.3807546](https://doi.org/10.1145/3803784.3807546)
 
-Nadia Mariyan Smith, Nils Bonfils, Han Qiao, Christoph Becker. 2026. Relational Aesthesis in Permacomputing Practice: Building a Solar Powered Website from Reclaimed Materials. In Proceedings of Computing within Limits (LIMITS 2026), June 2026.  
+**Nadia Mariyan Smith**, **Nils Bonfils**, **Han Qiao**, **Christoph Becker**. 2026. Relational Aesthesis in Permacomputing Practice: Building a Solar Powered Website from Reclaimed Materials. In Proceedings of Computing within Limits (LIMITS 2026), June 2026.  
 
 [https://doi.org/10.48550/arXiv.2605.30706](https://doi.org/10.48550/arXiv.2605.30706)
 
-Nils Bonfils and Christoph Becker. 2026. A Scoping Review of Methods to Measure the Energy and Carbon Footprint of Web Tracking and Advertising. the 2nd International Workshop on Low Carbon Computing (LOCO 2026), Lancaster, United Kingdom, August 2026. 
+**Nils Bonfils** and **Christoph Becker**. 2026. A Scoping Review of Methods to Measure the Energy and Carbon Footprint of Web Tracking and Advertising. the 2nd International Workshop on Low Carbon Computing (LOCO 2026), Lancaster, United Kingdom, August 2026. 
 
 [https://doi.org/10.48550/arXiv.2608.19495](https://doi.org/10.48550/arXiv.2608.19495)
 
+---
+
 # [**Subscribe to the JSD Lab Newsletter**](https://cryptpad.fr/form/#/2/form/view/-2dkjtFJsIalR1iNIqPSAUj+zGMXVu9I+AV2NerRQ2M/)
+
+---
 
 # The Just Sustainability Design Lab Online
 
-| [The JSD Lab Website](https://justsustainabilitydesign.org/) | [LinkedIn](https://www.linkedin.com/company/just-sustainability-design-lab) |
-| ------------------------------------------------------------ | --------------------------------------------------------------------------- |
+<table style="border-collapse: collapse; margin: 0 auto;">
+  <tr>
+    <td style="border:none; padding: 0.5rem 1rem;">
+      <a href="https://justsustainabilitydesign.org/">The JSD Lab Website</a>
+    </td>
+    <td style="border:none; padding: 0.5rem 1rem;">
+      <a href="https://www.linkedin.com/company/just-sustainability-design-lab">LinkedIn</a>
+    </td>
+  </tr>
+</table>
