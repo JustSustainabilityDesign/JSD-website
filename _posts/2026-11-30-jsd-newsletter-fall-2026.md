@@ -37,9 +37,9 @@ We never miss a chance to gather outside with our friends from [the Street Lab](
 
 Join us for our third JSD Open Lab, a space for collective inquiry and interdisciplinary exchange.
 
-**📅 Monday, December 14, 2026**\
-**🕞 3:30 p.m. EST | Duration: 60–90 minutes**\
-**📍 [Online via Zoom](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)**\
+**📅 Monday, December 14, 2026**
+**🕞 3:30 p.m. EST | Duration: 60–90 minutes**
+**📍 [Online via Zoom](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)**
 
 [**Register to join the conversation**](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)
 
@@ -188,11 +188,12 @@ LIMITS is an interdisciplinary forum exploring the role of computing in a world 
 
 [**https://computingwithinlimits.org/**](https://computingwithinlimits.org/)
 
+
 ## “Cripping” Data Infrastructures Wins STS Making and Doing Award at 4S Toronto 2026
 
 “Cripping” Data Infrastructures: How We Enact Care, Knowledge, and Agency as Type 1 Diabetics was among the winners of the 2026 STS Making and Doing Awards at the Society for Social Studies of Science (4S) conference in Toronto.
 
-Organized by and featuring the work of several members of the T1D/sign Collective: Laura Forlano (Northeastern University), Julia Gordon (University of California, San Francisco), and Christoph Becker (University of Toronto), Noah Kernis, Lohitha Kethu [[https://lohithakethu.com/](https://lohithakethu.com/)], Carrie Rentschler (McGill University), Samuel Thulin [[https://samuelthulin.com/](https://samuelthulin.com/)]. The project explores how people living with Type 1 diabetes navigate data infrastructures, medical technologies, and institutional systems of care
+Organized by and featuring the work of several members of the T1D/sign Collective: Laura Forlano (Northeastern University), Julia Gordon (University of California, San Francisco), and Christoph Becker (University of Toronto), Noah Kernis, Lohitha Kethu ([https://lohithakethu.com/](https://lohithakethu.com/)), Carrie Rentschler (McGill University), Samuel Thulin ([https://samuelthulin.com/](https://samuelthulin.com/)). The project explores how people living with Type 1 diabetes navigate data infrastructures, medical technologies, and institutional systems of care
 
 Professor Becker, with significant contributions from JSD lab member Cristian Velásquez, contributed Accounting for Body Parts, an interactive piece inviting the audience to manually scroll through years of email correspondence documenting his efforts to secure insurance reimbursement for the diabetic technology parts that need to be replaced in his body every few days. 
 
