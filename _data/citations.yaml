@@ -1419,7 +1419,7 @@
   - A. Caetano
   publisher: International Conference on Digital Preservation (IPRES)
   date: '2020-01-01'
-  link: http://benchmark-dp.org/caiwipres/
+  link: https://ww16.benchmark-dp.org/caiwipres/?sub1=20261201-0002-144c-9ddd-aba1cf641969
   type: paper
   plugin: sources.py
   file: sources.yaml
