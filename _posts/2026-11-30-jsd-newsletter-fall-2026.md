@@ -38,6 +38,7 @@ excerpt: "In this issue of the JSD Lab Fall newsletter, we remember Curtis McCor
 Join us for our third JSD Open Lab, a space for collective inquiry and interdisciplinary exchange.
 
 📅**Monday, December 14, 2026**
+
 🕙**3:30 p.m. EST. Duration: 60–90 minutes**
 
 📍**[Online via Zoom](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)**
