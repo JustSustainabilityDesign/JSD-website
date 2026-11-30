@@ -91,6 +91,7 @@ His doctoral dissertation, *Civic Participation and Democratic Experience: Civic
 
 We all have learned a lot from Curtis, who remains an inspiration. Our thoughts are with Curtis's family, friends, colleagues, and the communities he helped thrive. The Civic Tech Toronto community and the Just Sustainability Design lab are planning to host an event to honor Curtis’ life and work in early 2027. Please stay tuned, and please reach out if you’d like to be involved.
 
+
 ## Welcoming Julia McKenna to the JSD Lab
 
 We are delighted to welcome Julia McKenna, a new PhD student at the University of Toronto's Faculty of Information, working with Professor Christoph Becker.
@@ -98,6 +99,7 @@ We are delighted to welcome Julia McKenna, a new PhD student at the University o
 Julia's research explores how local and non-Western knowledge systems can inform the design and use of environmental data technologies. She is particularly interested in how communities can build equity and resilience through, with, and in spite of environmental data systems. Julia holds an MSc in Smart and Sustainable Cities from Trinity College Dublin and a BA in Sociology from the University of Notre Dame.
 
 Her recent publication at CHI 2026, [*Noondawind: Co-Designed Dashboard for Indigenous Data Access and Environmental Policy Implementation*](https://dl.acm.org/doi/10.1145/3772318.3791870), presents a collaborative project with Ojibwe Nations and inter-Tribal partners to develop an environmental data platform supporting Indigenous data sovereignty, environmental stewardship, and treaty rights. The research demonstrates how culturally grounded, participatory design can bring Indigenous Knowledge and environmental monitoring data together to support community decision-making. Welcome to the JSD Lab, Julia!
+
 
 
 ## Bringing Data Closer: Han Qiao on Designing More Tangible and Sustainable Futures
@@ -109,6 +111,7 @@ Han Qiao, PhD candidate at the University of Toronto’s Faculty of Information 
 Through research with community advocates, creative practices, and critical approaches to data interaction, Han examines how data can become more tangible, emotionally resonant, and connected to lived experience. Her work challenges conventional approaches to data visualization and opens new possibilities for collective imagination, sustainability, and justice.
 
 [Read more about Han’s research on our website](https://justsustainabilitydesign.org/research/2026/11/01/han-qiao-data-visceralization.html)
+
 
 ## The Environmental Costs of Surveillance Capitalism: A Case Study of Social Media Platforms.
 
@@ -126,6 +129,7 @@ Nils is continuing and expanding this research to further investigate the enviro
 
 Read the open-access paper: [The Environmental Costs of Surveillance Capitalism: A Case Study of Social Media Platforms ](https://doi.org/10.48550/arXiv.2605.26314)
 
+
 ## Building a Solar Powered Website from Reclaimed Materials, Relational Aesthesis in Permacomputing Practice
 
 What would it mean to build digital infrastructure that works within ecological limits rather than assuming unlimited energy, hardware, and connectivity?
@@ -138,6 +142,7 @@ Sustainable computing is not only about improving technical efficiency. It must 
 
 Read the paper here: [Relational Aesthesis in Permacomputing Practice: Building a Solar Powered Website from Reclaimed Materials](https://doi.org/10.48550/arXiv.2605.30706)
 
+
 ## JSD Lab Receives Graduate Education Innovation Fund Grant for Sustainability Education
 
 Professor Christoph Becker and PhD student Nadia Smith have received funding from the University of Toronto's 2026 Graduate Education Innovation Fund (GEIF) for their project, *Cultivating Agency in Times of Crisis: A Futuring Workshop for Graduate Education in Sustainability*.
@@ -148,6 +153,7 @@ The project will also produce reusable teaching resources to help instructors in
 
 [Learn more about the Graduate Education Innovation Fund](https://www.sgs.utoronto.ca/about/innovation-in-graduate-education/graduate-education-innovation-fund/)
 
+
 ## Affiliate Researcher Harshit Gujral Begins Postdoctoral Fellowship at Harvard
 
 The JSD Lab congratulates affiliate researcher PhD Harshit Gujral on beginning his postdoctoral fellowship at the Harvard T.H. Chan School of Public Health, where he is working with [Professor Francesca Dominici](https://hsph.harvard.edu/profile/francesca-dominici/) to investigate the public health and environmental justice implications of AI infrastructure.
@@ -157,6 +163,7 @@ Harshit completed his PhD at the University of Toronto under the supervision of 
 At Harvard, Harshit is investigating the health and health equity impacts of air pollution associated with Colossus 1 and [Colossus 2](https://www.nytimes.com/2026/05/14/climate/elon-musk-xai-data-center-doj.html) data centres in Memphis, Tennessee. In a recent preprint co-authored with Professor Dominici, *Behind-the-Meter Versus Grid Electricity for AI Datacenters: Magnitude, Geography, and Equity of PM2.5-Attributable Mortality in Memphis*, the research team estimates that pollution associated with the data centre could contribute to 11 premature deaths annually, with approximately half of the estimated burden falling on lower-income communities of colour. Building on these findings, Harshit aims to develop digital sufficiency-based policy recommendations that place community health and environmental justice at the centre of decisions about data centre infrastructure.
 
 Read the preprint here: [Behind-the-Meter Versus Grid Electricity for AI Datacenters: Magnitude, Geography, and Equity of PM2.5-Attributable Mortality in Memphis](https://www.preprints.org/manuscript/202610.0819)
+
 
 ## Monica Iqbal: Exploring UX Research, Games, and Sustainable Technology
 
@@ -191,6 +198,7 @@ LIMITS is an interdisciplinary forum exploring the role of computing in a world 
 [**https://computingwithinlimits.org/**](https://computingwithinlimits.org/)
 
 
+
 ## “Cripping” Data Infrastructures Wins STS Making and Doing Award at 4S Toronto 2026
 
 “Cripping” Data Infrastructures: How We Enact Care, Knowledge, and Agency as Type 1 Diabetics was among the winners of the 2026 STS Making and Doing Awards at the Society for Social Studies of Science (4S) conference in Toronto.
@@ -210,6 +218,7 @@ As part of the exchange, two PhD students from each university visited the partn
 The initiative aims to prepare emerging researchers to take a leading role in addressing global challenges by advancing international PhD research and education grounded in justice, sustainability, and responsible technology design.
 
 [Learn more about the U of T–Warwick collaboration](https://warwick.ac.uk/global/theamericas/uotcasestudies/)
+
 
 ## Save the AI at DH2026: Making AI's Water Footprint Visible
 
