@@ -13,7 +13,7 @@ excerpt: ""
   image="/images/JSD_lab_Newsletter_3_1.png"
 %}
 
-We never miss a chance to gather outside with our friends from [the Street Lab](https://www.streetlab.tech/) and [the Labour Lab](https://labourlab.ca/). We are also super proud of Christoph and everyone at the T1D/sign Collective for their STS Making and Doing Award at 4S Toronto 2026
+*We never miss a chance to gather outside with our friends from [the Street Lab](https://www.streetlab.tech/) and [the Labour Lab](https://labourlab.ca/). We are also super proud of Christoph and everyone at the T1D/sign Collective for their STS Making and Doing Award at 4S Toronto 2026*
 
 ---
 
@@ -37,15 +37,15 @@ We never miss a chance to gather outside with our friends from [the Street Lab](
 
 Join us for our third JSD Open Lab, a space for collective inquiry and interdisciplinary exchange.
 
-**Monday, December 14, 2026**
+📅**Monday, December 14, 2026**
+🕙**3:30 p.m. EST. Duration: 60–90 minutes**
 
-**3:30 p.m. EST. Duration: 60–90 minutes**
-
-**[Online via Zoom](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)**
+📍**[Online via Zoom](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)**
 
 [**Register to join the conversation**](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)
 
-Xuan Ye will introduce The Peripatetic Studio, an ongoing pedagogical experiment at the University of Waterloo that brings together low-tech media art practices and outdoor education. Developed through two courses, Walking as a Method and Soft Coding, the studio extends into three interconnected technological experiments: the Peripatetic Server, Peripatetic Media, and Peripatetic Sensor. Each is evolving into an open-source technology kit and a series of workshops.
+
+[Xuan Ye](https://a.pureapparat.us/) will introduce The Peripatetic Studio, an ongoing pedagogical experiment at the University of Waterloo that brings together low-tech media art practices and outdoor education. Developed through two courses, Walking as a Method and Soft Coding, the studio extends into three interconnected technological experiments: the Peripatetic Server, Peripatetic Media, and Peripatetic Sensor. Each is evolving into an open-source technology kit and a series of workshops.
 
 The presentation will focus on the Peripatetic Server (2026–27), a solar-powered campus server with limited storage that goes offline when the weather turns. This winter, the server will host students’ net art projects before the experiment moves outdoors in the summer through portable mesh network nodes.
 
@@ -78,7 +78,7 @@ Curtis completed his PhD at the Faculty of Information, where he explored the in
   image="/images/JSD_lab_Newsletter_3_2.png"
 %}
 
-Curtis McCord (third from the left, top row) alongside fellow Civic Tech Toronto community members during virtual Hacknight #250 in 2020. *Image credit: Civic Tech Toronto (2020). Featured in Curtis W. McCord and Christoph Becker,[ Beyond Transactional Democracy: A Study of Civic Tech in Canada](https://doi.org/10.1145/3579462), CSCW 2023.*
+*Curtis McCord (third from the left, top row) alongside fellow Civic Tech Toronto community members during virtual Hacknight #250 in 2020. Image credit: Civic Tech Toronto (2020). Featured in Curtis W. McCord and Christoph Becker,[ Beyond Transactional Democracy: A Study of Civic Tech in Canada](https://doi.org/10.1145/3579462), CSCW 2023.*
 
 His doctoral dissertation, *Civic Participation and Democratic Experience: Civic Tech in Toronto*, examined how civic technology initiatives can strengthen communities, foster democratic engagement, and build relationships between citizens and public institutions. In an award-winning paper, he deconstructed the claims of Sidewalk Labs Toronto’s ‘smart cities’ project (published at ICT4S 2019; read it [here](https://arxiv.org/abs/1906.02266)). His thesis’ major argument emerging from his work with Civic Tech Toronto showed how participation in technology design can foster democratic engagement beyond the transactional voting of liberal democracies. We include here the abstract of his [CSCW 2023 paper ](https://doi.org/10.1145/3579462)to say it in his words:
 
@@ -96,9 +96,8 @@ We are delighted to welcome Julia McKenna, a new PhD student at the University o
 
 Julia's research explores how local and non-Western knowledge systems can inform the design and use of environmental data technologies. She is particularly interested in how communities can build equity and resilience through, with, and in spite of environmental data systems. Julia holds an MSc in Smart and Sustainable Cities from Trinity College Dublin and a BA in Sociology from the University of Notre Dame.
 
-Her recent publication at CHI 2026, [*Noondawind: Co-Designed Dashboard for Indigenous Data Access and Environmental Policy Implementation*](https://dl.acm.org/doi/10.1145/3772318.3791870), presents a collaborative project with Ojibwe Nations and inter-Tribal partners to develop an environmental data platform supporting Indigenous data sovereignty, environmental stewardship, and treaty rights. The research demonstrates how culturally grounded, participatory design can bring Indigenous Knowledge and environmental monitoring data together to support community decision-making.
+Her recent publication at CHI 2026, [*Noondawind: Co-Designed Dashboard for Indigenous Data Access and Environmental Policy Implementation*](https://dl.acm.org/doi/10.1145/3772318.3791870), presents a collaborative project with Ojibwe Nations and inter-Tribal partners to develop an environmental data platform supporting Indigenous data sovereignty, environmental stewardship, and treaty rights. The research demonstrates how culturally grounded, participatory design can bring Indigenous Knowledge and environmental monitoring data together to support community decision-making. Welcome to the JSD Lab, Julia!
 
-**Welcome to the JSD Lab, Julia!**
 
 ## Bringing Data Closer: Han Qiao on Designing More Tangible and Sustainable Futures
 
@@ -140,7 +139,7 @@ Read the paper here: [Relational Aesthesis in Permacomputing Practice: Building 
 
 ## JSD Lab Receives Graduate Education Innovation Fund Grant for Sustainability Education
 
-Professor Christoph Becker and PhD student Nadia Mariyan Smith have received funding from the University of Toronto's 2026 Graduate Education Innovation Fund (GEIF) for their project, *Cultivating Agency in Times of Crisis: A Futuring Workshop for Graduate Education in Sustainability*.
+Professor Christoph Becker and PhD student Nadia Smith have received funding from the University of Toronto's 2026 Graduate Education Innovation Fund (GEIF) for their project, *Cultivating Agency in Times of Crisis: A Futuring Workshop for Graduate Education in Sustainability*.
 
 The project responds to the challenges graduate students and technology professionals face in identifying meaningful ways to contribute to just and sustainable futures. Through guided reflection, collaborative future-building, and practical pathway development, the workshop will help participants envision alternative futures and identify actionable strategies for more just and sustainable technology design.
 
