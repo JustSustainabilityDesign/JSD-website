@@ -19,13 +19,13 @@ We never miss a chance to gather outside with our friends from [the Street Lab](
 
 <h1>Contents</h1>
 
-[Upcoming](#upcoming)
+[UPCOMING](#upcoming)
 
-[Lab News](#lab-news)
+[LAB NEWS](#lab-news)
 
-[Collaborations](#collaborations)
+[COLLABORATIONS](#collaborations)
 
-[Recent Publications](#recent-publications)
+[RECENT PUBLICATIONS](#recent-publications)
 
 # [**Subscribe to the JSD Lab Newsletter**](https://cryptpad.fr/form/#/2/form/view/-2dkjtFJsIalR1iNIqPSAUj+zGMXVu9I+AV2NerRQ2M/)
 
@@ -37,9 +37,11 @@ We never miss a chance to gather outside with our friends from [the Street Lab](
 
 Join us for our third JSD Open Lab, a space for collective inquiry and interdisciplinary exchange.
 
-**📅 Monday, December 14, 2026**
-**🕞 3:30 p.m. EST | Duration: 60–90 minutes**
-**📍 [Online via Zoom](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)**
+**Monday, December 14, 2026**
+
+**3:30 p.m. EST. Duration: 60–90 minutes**
+
+**[Online via Zoom](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)**
 
 [**Register to join the conversation**](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)
 
