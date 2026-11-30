@@ -46,13 +46,13 @@ Join us for our third JSD Open Lab, a space for collective inquiry and interdisc
 [**Register to join the conversation**](https://utoronto.zoom.us/meeting/register/UIhmz0SYTeGxG2oc4KfHqw)
 
 
-[Xuan Ye](https://a.pureapparat.us/) will introduce The Peripatetic Studio, an ongoing pedagogical experiment at the University of Waterloo that brings together low-tech media art practices and outdoor education. Developed through two courses, Walking as a Method and Soft Coding, the studio extends into three interconnected technological experiments: the Peripatetic Server, Peripatetic Media, and Peripatetic Sensor. Each is evolving into an open-source technology kit and a series of workshops.
+Xuan Ye will introduce The Peripatetic Studio, an ongoing pedagogical experiment at the University of Waterloo that brings together low-tech media art practices and outdoor education. Developed through two courses, Walking as a Method and Soft Coding, the studio extends into three interconnected technological experiments: the Peripatetic Server, Peripatetic Media, and Peripatetic Sensor. Each is evolving into an open-source technology kit and a series of workshops.
 
 The presentation will focus on the Peripatetic Server (2026–27), a solar-powered campus server with limited storage that goes offline when the weather turns. This winter, the server will host students’ net art projects before the experiment moves outdoors in the summer through portable mesh network nodes.
 
 **Our Guest Speaker**
 
-Xuan Ye is an artist, technologist, and Assistant Professor in New Media Art at the University of Waterloo. Working across sound studies, computational poetics, and human–computer interaction, their research and creative practice bring improvisation and computation together to examine how humans and machines shape one another, from embodied experiences to ecological systems.
+[Xuan Ye](https://a.pureapparat.us/) is an artist, technologist, and Assistant Professor in New Media Art at the University of Waterloo. Working across sound studies, computational poetics, and human–computer interaction, their research and creative practice bring improvisation and computation together to examine how humans and machines shape one another, from embodied experiences to ecological systems.
 
 **From the JSD Lab**
 
