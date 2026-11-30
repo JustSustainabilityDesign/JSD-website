@@ -222,7 +222,7 @@ The initiative aims to prepare emerging researchers to take a leading role in ad
 
 ## Save the AI at DH2026: Making AI's Water Footprint Visible
 
-**Victoria G. D. Landau**, a visiting researcher at the Just Sustainability Design Lab in 2025, presented a new poster from the Lab's *Save the AI* campaign at **DH2026**,[ the 36th annual conference of the Alliance of Digital Humanities Organizations (ADHO)](https://dh2026.adho.org/), held July 27–31 in Daejeon, South Korea.
+Victoria G. D. Landau, a visiting researcher at the Just Sustainability Design Lab in 2025, presented a new poster from the Lab's *Save the AI* campaign at **DH2026**,[ the 36th annual conference of the Alliance of Digital Humanities Organizations (ADHO)](https://dh2026.adho.org/), held July 27–31 in Daejeon, South Korea.
 
 Continuing *Save the AI's* mission to make the environmental impacts of artificial intelligence visible, the poster draws attention to the enormous quantities of freshwater required to operate data centres. Using nearby Daecheongho Lake as a provocative comparison, it asks: What if the lake's 1.5 billion tonnes of water were used to supply Google's data centres? According to the poster's calculations, that would cover 29 years of freshwater withdrawals. Will you volunteer at your local lake to be next?
 
