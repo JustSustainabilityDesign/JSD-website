@@ -13,7 +13,7 @@ excerpt: "In this issue of the JSD Lab Fall newsletter, we remember Curtis McCor
   image="/images/JSD_lab_Newsletter_3_1.png"
 %}
 
-*We never miss a chance to gather outside with our friends from [the Street Lab](https://www.streetlab.tech/) and [the Labour Lab](https://labourlab.ca/). On the right, Christoph with members of the T1D/sign Collective for their STS Making and Doing Award at 4S Toronto 2026*
+*We never miss a chance to gather outside with our friends from [the Street Lab](https://www.streetlab.tech/) and [the Labour Lab](https://labourlab.ca/). On the right, Christoph with members of the T1D/sign Collective Carrie Rentschler, Laura Forlano and Julia Gordon at their STS Making and Doing contribution “Cripping Data Infrastructures”, for which they received a Making and Doing Award at 4S Toronto 2026.*
 
 ---
 
