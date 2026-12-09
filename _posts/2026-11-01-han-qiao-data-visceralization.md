@@ -6,10 +6,8 @@ categories:
   - research
 tags:
   - data visceralization
-  - urban sustainability
   - human-computer interaction
-  - community advocacy
-  - sustainable futures
+
 excerpt: "Han Qiao's research explores how data visceralization can connect datasets with lived experience, emotion, and collective imagination to support more sustainable futures."
 ---
 
