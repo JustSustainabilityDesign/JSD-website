@@ -74,12 +74,10 @@ The Just Sustainability Design Lab wants to celebrate the life of Curtis McCord,
 
 Curtis completed his PhD at the Faculty of Information, where he explored the intersections of civic participation, technology development, and democracy. Beyond academia, he was a dedicated member of [Civic Tech Toronto](https://civictech.ca/), contributing for years to its volunteer-led community bringing together residents, technologists, and public servants to address civic challenges. Most recently, as a Policy Analyst at the Canadian Anti-Monopoly Project (CAMP), he continued his commitment to challenging concentrations of power and advancing a fairer, more democratic economy, writing about topics such as the [cloud oligarchy](https://financialpost.com/technology/europe-tackling-cloud-oligarchy-why-isnt-canada/).
 
-
 {%
   include figure.html
   image="/images/JSD_lab_Newsletter_3_2.png"
 %}
-
 
 Curtis McCord (third from the left, top row) alongside fellow Civic Tech Toronto community members during virtual Hacknight #250 in 2020. Image credit: Civic Tech Toronto (2020). Featured in Curtis W. McCord and Christoph Becker,[ Beyond Transactional Democracy: A Study of Civic Tech in Canada](https://doi.org/10.1145/3579462), CSCW 2023.
 

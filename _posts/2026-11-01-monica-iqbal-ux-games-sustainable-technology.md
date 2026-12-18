@@ -24,6 +24,7 @@ Monica designed and conducted a UX research study, collecting data through surve
 
 Her research found that the companion app improved the efficiency and accessibility of gameplay while strengthening its educational potential. Participants gained insights into software development and the long-term implications of design decisions, while the Earthbook scenario encouraged speculative thinking about environmentally responsible technologies.
 
+[Read Undecided? and Earthbook - Exploring Intertemporal Choices in Environmental Social Media Design](https://utoronto.scholaris.ca/items/9d2dabc0-f4ee-4d5c-aa96-fb3fc523568f)
 [Explore the Undecided app](https://enviroprogrammer.github.io/ud-app/)
 
 ## Learn more about Undecided
